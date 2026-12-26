@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Greeting Card Maker</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="card" width="900" height="1400" role="img" aria-label="Painted Christmas card: moonlit snowy forest with a decorated tree"></canvas>
+  <form id="controls">
+    <h1>Make your Christmas card</h1>
+    <label>Template
+      <select id="template">
+        <option value="night">Winter wonderland</option>
+        <option value="aurora">Northern lights</option>
+        <option value="berry">Berry dusk</option>
+        <option value="frost">Silver frost</option>
+      </select>
+    </label>
+    <div class="row">
+      <label>Sky <input type="color" id="sky"></label>
+      <label>Tree <input type="color" id="tree"></label>
+      <label>Baubles <input type="color" id="bauble"></label>
+      <label>Text <input type="color" id="ink" value="#ffe7a3"></label>
+    </div>
+    <label>Greeting <input id="greeting" maxlength="32" value="Merry Christmas"></label>
+    <label>Message <textarea id="message" maxlength="90" rows="2">May your night be calm and your year be bright.</textarea></label>
+    <label>From <input id="from" maxlength="30" placeholder="Your name"></label>
+    <fieldset>
+      <legend>Decorations</legend>
+      <label><input type="checkbox" id="showText" checked> Greeting</label>
+      <label><input type="checkbox" id="stars" checked> Stars</label>
+      <label><input type="checkbox" id="trail" checked> Star trail</label>
+      <label><input type="checkbox" id="snow" checked> Snowfall</label>
+      <label><input type="checkbox" id="santa"> Santa</label>
+      <label><input type="checkbox" id="gifts"> Gifts</label>
+    </fieldset>
+    <button type="button" id="download">Download card</button>
+  </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
